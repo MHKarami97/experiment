@@ -295,6 +295,10 @@ const globalMessages = {
       snellRefraction: {
         title: 'شکست نور و قانون اسنل-دکارت',
         description: 'بررسی بازتاب و شکست نور در مرز دو محیط، قانون اسنل، زاویه حد و بازتاب کلی (TIR)، زاویه بروستر، و پاشندگی رنگین‌کمانی'
+      },
+      geometricOptics: {
+        title: 'عدسی‌ها و آینه‌ها (اپتیک هندسی)',
+        description: 'بررسی تشکیل تصویر در عدسی‌های همگرا و واگرا و آینه‌های کروی مقعر و محدب، رابطه گاوس، پرتوهای مشخصه و بزرگنمایی خطی'
       }
     },
     experiment: {
@@ -569,6 +573,10 @@ const globalMessages = {
       snellRefraction: {
         title: "Reflection & Snell's Law of Refraction",
         description: "Investigate reflection and refraction at optical interfaces, Snell's law, critical angle and Total Internal Reflection (TIR), Brewster angle, and rainbow chromatic dispersion"
+      },
+      geometricOptics: {
+        title: "Geometric Optics: Lenses & Curved Mirrors",
+        description: "Explore image formation with converging/diverging thin lenses and concave/convex spherical mirrors, Gaussian formula, principal ray tracing, and lateral magnification"
       }
     },
     experiment: {

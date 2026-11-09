@@ -835,6 +835,33 @@ export const EXPERIMENT_CATALOG: ExperimentCatalogItem[] = [
         }
       };
     }
+  },
+  {
+    id: 'physics/optics/geometric-optics',
+    subject: 'physics',
+    topic: 'optics',
+    titleKey: 'experiments.geometricOptics.title',
+    descKey: 'experiments.geometricOptics.description',
+    gradeTags: ['middle-school', 'high-school', 'university'],
+    difficulty: 'medium',
+    engine: 'canvas2d',
+    status: 'tested',
+    load: async () => {
+      const [configModule, uiModule, faModule, enModule] = await Promise.all([
+        import('./physics/optics/geometric-optics/config'),
+        import('./physics/optics/geometric-optics/ui/Experiment.vue'),
+        import('./physics/optics/geometric-optics/i18n/fa.json'),
+        import('./physics/optics/geometric-optics/i18n/en.json')
+      ]);
+      return {
+        config: configModule.geometricOpticsConfig,
+        component: uiModule.default,
+        messages: {
+          fa: faModule.default,
+          en: enModule.default
+        }
+      };
+    }
   }
 ];
 

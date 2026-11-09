@@ -76,7 +76,8 @@ async function loadPlugin() {
         'doppler-effect': 'dopplerEffect',
         'beats-fourier': 'beatsFourier',
         'resonance-tubes': 'resonanceTubes',
-        'snell-refraction': 'snellRefraction'
+        'snell-refraction': 'snellRefraction',
+        'geometric-optics': 'geometricOptics'
       };
       const ns = nsMap[id as string] || (id as string);
       if (plugin.messages.fa) {

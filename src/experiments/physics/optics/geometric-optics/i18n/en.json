@@ -1,0 +1,63 @@
+{
+  "elementType": "Optical Element Type",
+  "elem_converging_lens": "Converging Lens (Biconvex, f > 0)",
+  "elem_diverging_lens": "Diverging Lens (Biconcave, f < 0)",
+  "elem_concave_mirror": "Concave Spherical Mirror (f > 0)",
+  "elem_convex_mirror": "Convex Spherical Mirror (f < 0)",
+  "elem_plane_mirror": "Flat Plane Mirror (f = ∞)",
+
+  "focalLength": "Focal Length (|f|)",
+  "focalLength_desc": "Distance from optical center or vertex to primary focal point in cm",
+  "objectDistance": "Object Distance (d_o)",
+  "objectDistance_desc": "Distance of the object (candle / arrow) from the optical element in cm",
+  "objectHeight": "Object Height (h_o)",
+  "objectHeight_desc": "Physical height of the object in cm",
+  "aperture": "Element Clear Aperture",
+  "aperture_desc": "Physical diameter of the lens or mirror for spherical aberration analysis",
+
+  "real_aberration_effect": "In real mode, marginal rays bend with stronger refractive angles than paraxial rays, causing longitudinal spherical aberration",
+
+  "preset_two_f_symmetric": "Unit Magnification at 2F (d_o = 2f)",
+  "preset_magnifying_glass": "Magnifying Glass (Object inside focal point d_o < f)",
+  "preset_camera_projector": "Camera & Projector (Object beyond 2F)",
+  "preset_diverging_virtual": "Diverging Lens (Virtual Diminished Image)",
+  "preset_concave_mirror_shave": "Concave Vanity Mirror (Virtual Magnification)",
+  "preset_convex_rearview": "Convex Vehicle Side Mirror (Wide Field of View)",
+
+  "tool_screen": "Image Screen",
+  "tool_rayProbe": "Optical Ray Probe",
+
+  "formula_gaussian": "Gaussian Thin Lens & Mirror Equation",
+  "formula_gaussian_desc": "Relates focal length, object distance, and image distance: 1/f = 1/d_o + 1/d_i",
+  "formula_magnification": "Lateral Linear Magnification (m)",
+  "formula_magnification_desc": "Ratio of image height to object height: m = -d_i / d_o = h_i / h_o",
+  "formula_optical_power": "Optical Power (Diopters)",
+  "formula_optical_power_desc": "Converging or diverging strength in reciprocal meters: D = 1 / f",
+  "formula_lensmaker": "Lensmaker's Equation",
+  "formula_lensmaker_desc": "Focal length derived from glass refractive index and surface curvature radii",
+
+  "telemetryTitle": "Optics Telemetry, Image Location & Magnification",
+  "focalLengthVal": "Signed Focal Length (f)",
+  "objectDistVal": "Object Distance (d_o)",
+  "imageDistVal": "Image Distance (d_i)",
+  "imageHeightVal": "Image Height (h_i)",
+  "magnificationVal": "Lateral Magnification (m)",
+  "opticalPowerVal": "Optical Power (D)",
+  "imageNatureVal": "Image Characteristics",
+
+  "nature_real_inverted_magnified": "Real, Inverted, Magnified",
+  "nature_real_inverted_same": "Real, Inverted, Same Size (at 2F)",
+  "nature_real_inverted_diminished": "Real, Inverted, Diminished (Camera mode)",
+  "nature_virtual_upright_magnified": "Virtual, Upright, Magnified (Magnifying glass)",
+  "nature_virtual_upright_diminished": "Virtual, Upright, Diminished",
+  "nature_at_infinity": "Image at Infinity (Parallel collimated beam)",
+
+  "ray_parallel": "Parallel Ray (Red)",
+  "ray_central": "Central Ray (Green)",
+  "ray_focal": "Focal Ray (Blue)",
+
+  "theoryTitle": "Geometric Optics: Lenses & Spherical Curved Mirrors",
+  "theoryP1": "In geometric optics, light propagation is modeled by discrete rectilinear rays. A converging (convex) lens refracts incident parallel rays toward a real focus (F), whereas a diverging (concave) lens refracts parallel rays outward so that they appear to emanate from a virtual focal point behind the lens.",
+  "theoryP2": "By tracing the three canonical principal rays (Parallel, Central, and Focal rays), the image position is located where the real rays or their backward virtual extensions intersect. Real images can be formed on a projection screen or camera sensor; virtual images cannot be captured on a screen and exist as perceptual projections.",
+  "theoryP3": "Concave spherical mirrors converge light to a focal point in front of the mirror, while convex mirrors possess a virtual focus behind the mirror. By Cartesian sign convention, object distance is positive, real image distance is positive on the transmission side of lenses, and virtual image distance is negative."
+}

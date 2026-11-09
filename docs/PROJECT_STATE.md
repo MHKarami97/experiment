@@ -1,7 +1,7 @@
 # Virtual Science Lab — Project State
 
 ## Current Phase: Phase 2 (Physics Experiments Batch) — IN PROGRESS
-**Status:** 28 Experiments Built & Tested (149/149 Unit Tests Pass, 0 Missing i18n Keys, 100% Mobile Responsive)
+**Status:** 29 Experiments Built & Tested (156/156 Unit Tests Pass, 0 Missing i18n Keys, 100% Mobile Responsive)
 **Date:** 2026-11-09
 
 ## What Exists & Has Been Built
@@ -88,6 +88,7 @@
 26. `physics/waves/beats-fourier` (tested) — Beats & Fourier Analysis (Two-tone acoustic beats $f_{\text{beat}} = |f_1 - f_2|$, modulation envelope, carrier frequency, fine instrument tuning, Fourier series synthesis of square, sawtooth, and triangle waves, Gibbs phenomenon, and live discrete FFT magnitude spectrum).
 27. `physics/waves/resonance-tubes` (tested) — Resonance Tubes & Speed of Sound (Closed-pipe water column resonance $L_n + \Delta L = (2n-1)\frac{\lambda}{4}$, acoustic end correction $\Delta L = 0.61 r$, end-correction elimination formula $v = 2f(L_{n+1}-L_n)$, temperature & humidity sound speed $v(T) = 331.3\sqrt{1+T/273.15}$, Helmholtz resonator cavity frequency, interactive leveling reservoir bottle, and Web Audio resonance tone synthesis).
 28. `physics/optics/snell-refraction` (tested) — Reflection & Snell's Law of Refraction (Law of reflection $\theta_r = \theta_i$, Snell's law $n_1 \sin\theta_1 = n_2 \sin\theta_2$, critical angle and Total Internal Reflection $\theta_c = \arcsin(n_2/n_1)$, Brewster's angle $\theta_B = \arctan(n_2/n_1)$, Fresnel reflectance/transmittance, Cauchy chromatic dispersion $n(\lambda) = n_0 + B/\lambda^2$, interactive laser protractor, and semicircular optical block).
+29. `physics/optics/geometric-optics` (tested) — Geometric Optics: Lenses & Curved Mirrors (Gaussian conjugate equation $1/f = 1/d_o + 1/d_i$, lateral magnification $m = -d_i/d_o = h_i/h_o$, diopter optical power $D = 1/f_{\text{m}}$, biconvex converging and biconcave diverging lenses, concave and convex spherical curved mirrors, 3 canonical principal rays with virtual back-extensions, draggable candle object, and real/virtual image classification).
 
 ## Next Experiment
-- `physics/optics/geometric-optics` — Geometric Optics: Lenses & Curved Mirrors (عدسی‌های همگرا و واگرا، آینه‌های مقعر و محدب، فرمول گاوس و تشکیل تصویر حقیقی و مجازی).
+- `physics/optics/double-slit` — Young's Double Slit Experiment (آزمایش دوشکاف یانگ، تداخل امواج نوری، پهنای نوارها و اندازه‌گیری طول‌موج نور).
